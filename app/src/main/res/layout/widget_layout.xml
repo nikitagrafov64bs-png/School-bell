@@ -3,16 +3,17 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="10dp"
-    android:background="#CC1E1E1E">
+    android:padding="14dp"
+    android:background="@drawable/bg_glass">
 
     <TextView
         android:id="@+id/widgetTitle"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="До перемены"
-        android:textColor="#FFFFFF"
-        android:textSize="12sp"/>
+        android:textColor="#CCFFFFFF"
+        android:textSize="13sp"
+        android:fontFamily="sans-serif-medium"/>
 
     <TextView
         android:id="@+id/widgetTimer"
@@ -20,7 +21,7 @@
         android:layout_height="wrap_content"
         android:text="00:00"
         android:textColor="#4FC3F7"
-        android:textSize="24sp"
+        android:textSize="30sp"
         android:textStyle="bold"/>
 
     <TextView
@@ -28,6 +29,8 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text=""
-        android:textColor="#CCCCCC"
-        android:textSize="11sp"/>
+        android:textColor="#B3FFFFFF"
+        android:textSize="12sp"
+        android:maxLines="2"
+        android:ellipsize="end"/>
 </LinearLayout>
